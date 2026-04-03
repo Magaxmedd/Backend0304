@@ -1,0 +1,3 @@
+C:\Users\ASUS\OneDrive\İş masası\Backend\Backend0304\WebApplication1\WebApplication1\wwwroot\css\site.css
+C:\Users\ASUS\OneDrive\İş masası\Backend\Backend0304\WebApplication1\WebApplication1\wwwroot\favicon.ico
+C:\Users\ASUS\OneDrive\İş masası\Backend\Backend0304\WebApplication1\WebApplication1\wwwroot\js\site.js
